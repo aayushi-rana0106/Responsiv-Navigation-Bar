@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:  serif;
+  background-color: #151d6d;
+  color: #c0d2df;
+  line-height: 1.6;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Navbar */
+header {
+  position: sticky;
+  top: 0;
+  background-color: #171452;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #e8f2f7;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #beb7d3;
+}
+
+/* Menu button */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  margin: 5px;
+  background-color: #ffffff;
+}
+
+/* Sections */
+section {
+  padding: 70px 30px;
+  text-align: center;
+  scroll-margin-top: 60px;
+}
+
+.hero {
+  padding: 130px 30px;
+}
+
+.small {
+  color: #c0d2df;
+}
+
+h1 {
+  font-size: 45px;
+  margin: 10px 0;
+}
+
+h1 span {
+  color: #c0d2df;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background-color: rgb(28, 17, 75);
+  border-radius: 25px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.box {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #0e1a51;
+  border-radius: 10px;
+}
+
+.grid .box {
+  width: 280px;
+  margin: 0;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* Mobile view */
+@media (max-width: 700px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #181e5f;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
